@@ -1,5 +1,32 @@
 [
   {
+    "id": "podcast:big-questions:2026-11-24",
+    "publishedAt": "2026-11-24T08:00:00Z",
+    "datePrecision": "day",
+    "type": "podcast-guest",
+    "publisher": "Big Questions with Cal Fussman",
+    "title": "Fix Your Biggest Weakness . . . in 29 Minutes",
+    "url": "https://www.calfussman.com/podcasts/fix-your-biggest-weakness-in-29-minutes",
+    "platform": "Podcast",
+    "platforms": [
+      "Cal Fussman",
+      "Libsyn",
+      "Apple Podcasts"
+    ],
+    "distributionUrls": [
+      "https://bigquestions-calfussman.libsyn.com/fix-your-biggest-weakness-in-29-minutes",
+      "https://podcasts.apple.com/ca/podcast/fix-your-biggest-weakness-in-29-minutes/id1315791659?i=1000803744710"
+    ],
+    "views": null,
+    "engagements": null,
+    "reachStatus": "not-visible",
+    "source": "web-verified",
+    "discoveredAt": "2026-12-27T23:37:42.178Z",
+    "verifiedAt": "2026-12-27T23:37:42.178Z",
+    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "notes": "Guest confirmed on original publisher page. Episode release November 24 per Libsyn and Apple; publisher article dated November 23. No audience/view metric exposed. Counted once across platforms."
+  },
+  {
     "id": "linkedin:society-for-information-management:7503439457874767872",
     "publishedAt": "2026-09-11T12:00:00-07:00",
     "datePrecision": "relative-day",
@@ -613,22 +640,28 @@
       "YouTube",
       "Spotify"
     ],
-    "views": 184152,
+    "views": 200466,
     "viewsPrecision": "exact-visible",
-    "viewsVerifiedAt": "2026-10-25T13:04:40.957Z",
+    "viewsVerifiedAt": "2026-12-27T23:37:42.178Z",
     "engagements": null,
     "reachStatus": "visible",
     "source": "web-verified",
     "discoveredAt": "2026-07-25T23:50:53.000Z",
-    "verifiedAt": "2026-10-25T13:04:40.957Z",
+    "verifiedAt": "2026-12-27T23:37:42.178Z",
     "notes": "Guest appearance verified on the video page and expanded description. Publication date is day precision; time is a placeholder. Views are video plays, not unique reach. Publisher subscribers are not included in Geoff’s owned audience. Spotify and YouTube are the same July 15 interview; counted once.",
-    "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
     "distributionUrls": [
       "https://open.spotify.com/episode/5bqeSQvESaeaNoT32BPFod"
     ],
     "mergedIds": [
       "podcast:bigdeal:2026-07-15"
-    ]
+    ],
+    "metricVerifiedAt": {
+      "views": "2026-12-27T23:37:42.178Z"
+    },
+    "metricSources": {
+      "views": "web-verified"
+    }
   },
   {
     "id": "linkedin:scott-jeffrey-miller:7513937161126244352",

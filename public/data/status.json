@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:29:09.942Z",
-  "timezone": "America/Vancouver",
+  "generatedAt": "2026-12-27T23:37:42.178Z",
+  "timezone": "America/Los_Angeles",
   "providers": [
     {
       "id": "youtube",
@@ -50,9 +50,9 @@
       "label": "Earned media search",
       "mode": "search",
       "status": "ready",
-      "detail": "October 25 search covered public web and YouTube-indexed results; no new unique appearance confirmed in this limited search. Reverified Codie video. Front Row Dads appearance confirmed on its publisher page; existing record retained with an additional source URL. X audience was verified but its timeline failed after retry. LinkedIn post metrics retain prior verification times; profile activity was inspected without refreshing individual metrics. Existing appearances retained without duplicates; search is not exhaustive.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastSuccessAt": "2026-10-25T13:04:40.957Z"
+      "detail": "December 27 public web and YouTube-indexed search; Codie video reverified at 200466 views. Added one deduplicated Big Questions with Cal Fussman guest appearance confirmed on original publisher page. Search not exhaustive.",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastSuccessAt": "2026-12-27T23:37:42.178Z"
     },
     {
       "id": "loops",
@@ -60,7 +60,7 @@
       "mode": "browser",
       "status": "unavailable",
       "detail": "Built-in browser reached the Loops sign-in page. Previous September 27 subscriber observation retained as stale.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "login-required"
     },
     {
@@ -68,40 +68,40 @@
       "label": "LinkedIn browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in browser access and audience verified October 25. Visible profile activity inspected; company feed sorted Recent. Only observed metrics received new verification times.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "detail": "Signed-in access and visible audience verified December 27. Profile activity inspected with limited coverage. Company LinkedIn audience rounded (1.4K); individual unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-10-25T13:04:40.957Z"
+      "lastSuccessAt": "2026-12-27T23:37:42.178Z"
     },
     {
       "id": "instagram-browser",
       "label": "Instagram browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in browser access and audience verified October 25. Visible profile activity inspected; company feed sorted Recent. Only observed metrics received new verification times.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "detail": "Signed-in access and visible audience verified December 27. Profile activity inspected with limited coverage. Company LinkedIn audience rounded (1.4K); individual unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-10-25T13:04:40.957Z"
+      "lastSuccessAt": "2026-12-27T23:37:42.178Z"
     },
     {
       "id": "x-browser",
       "label": "X browser",
       "mode": "browser",
-      "status": "partial",
-      "detail": "Signed-in access and audience verified October 25; timeline failed after retry. Prior activity values and timestamps retained.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "partial",
-      "lastSuccessAt": "2026-10-25T13:04:40.957Z"
+      "status": "ready",
+      "detail": "Signed-in access and visible audience verified December 27. Profile activity inspected with limited coverage. Company LinkedIn audience rounded (1.4K); individual unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "ready",
+      "lastSuccessAt": "2026-12-27T23:37:42.178Z"
     },
     {
       "id": "tiktok-browser",
       "label": "TikTok browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in browser access and audience verified October 25. Visible profile activity inspected; company feed sorted Recent. Only observed metrics received new verification times.",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "detail": "Signed-in access and visible audience verified December 27. Profile activity inspected with limited coverage. Company LinkedIn audience rounded (1.4K); individual unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-10-25T13:04:40.957Z"
+      "lastSuccessAt": "2026-12-27T23:37:42.178Z"
     }
   ]
 }

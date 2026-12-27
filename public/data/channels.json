@@ -9,17 +9,17 @@
     "color": "#004FA6",
     "profileUrl": "https://www.linkedin.com/in/geoff-woods-8534774/",
     "activityTracking": {
-      "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "verified",
+      "status": "partial",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "partial",
       "windowDays": 30,
-      "scope": "Latest ten profile posts inspected; no newer post than October 8 visible. Older post metrics retain their own verification times."
+      "scope": "Visible profile activity inspected December 27; limited coverage, not exhaustive. Unobserved metrics retain prior verification times."
     },
     "audienceTracking": {
       "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "verified"
     }
   },
@@ -33,17 +33,17 @@
     "color": "#3688F8",
     "profileUrl": "https://www.instagram.com/geoffwoods/",
     "activityTracking": {
-      "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
+      "status": "partial",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
       "windowDays": 30,
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "verified",
-      "scope": "Visible profile timeline/grid inspected; no claim of exhaustive platform coverage."
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "partial",
+      "scope": "Visible profile activity inspected December 27; limited coverage, not exhaustive. Unobserved metrics retain prior verification times."
     },
     "audienceTracking": {
       "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "verified"
     }
   },
@@ -57,17 +57,17 @@
     "color": "#1C1B17",
     "profileUrl": "https://x.com/geoffwoods",
     "activityTracking": {
-      "status": "unavailable",
-      "checkedAt": "2026-10-24T13:02:14.506Z",
+      "status": "partial",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
       "windowDays": 30,
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "unavailable",
-      "scope": "Audience verified; timeline returned Something went wrong after retry. Prior activity observations retained."
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "partial",
+      "scope": "Visible profile activity inspected December 27; limited coverage, not exhaustive. Unobserved metrics retain prior verification times."
     },
     "audienceTracking": {
       "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "verified"
     }
   },
@@ -82,17 +82,17 @@
     "color": "#FE2C55",
     "profileUrl": "https://www.tiktok.com/@realgeoffwoods",
     "activityTracking": {
-      "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
+      "status": "partial",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
       "windowDays": 30,
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "verified",
-      "scope": "Visible profile timeline/grid inspected; no claim of exhaustive platform coverage."
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "partial",
+      "scope": "Visible profile activity inspected December 27; limited coverage, not exhaustive. Unobserved metrics retain prior verification times."
     },
     "audienceTracking": {
       "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "verified"
     }
   },
@@ -107,16 +107,16 @@
     "profileUrl": "https://www.linkedin.com/company/ai-thought-leadership/",
     "activityTracking": {
       "status": "partial",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptStatus": "verified",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptStatus": "partial",
       "windowDays": 30,
-      "scope": "Recent sort selected; first visible company posts are eight months old. Limited visible feed inspection, not exhaustive coverage."
+      "scope": "Recent sort selected; first visible posts labelled 10mo. Audience displayed as 1.4K, stored with rounded precision. Limited feed coverage."
     },
     "audienceTracking": {
       "status": "verified",
-      "checkedAt": "2026-10-25T13:04:40.957Z",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "checkedAt": "2026-12-27T23:37:42.178Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "verified"
     }
   },
@@ -153,7 +153,7 @@
       "status": "unavailable",
       "checkedAt": "2026-09-27T13:17:01.428Z",
       "scope": "AIL Newsletter mailing list; Subscribed is true",
-      "lastAttemptAt": "2026-10-25T13:04:40.957Z",
+      "lastAttemptAt": "2026-12-27T23:37:42.178Z",
       "lastAttemptStatus": "login-required"
     },
     "activityTracking": {
