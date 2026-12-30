@@ -10,15 +10,16 @@
     "engagements": null,
     "reachStatus": "not-visible",
     "source": "browser-verified",
-    "updatedAt": "2026-12-27T23:37:42.178Z",
-    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "updatedAt": "2026-12-30T17:03:44.272Z",
+    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
     "notes": "Profile displayed 6d on December 27; inferred date with placeholder time. Only reactions visibly exposed; other metrics omitted.",
     "metricVerifiedAt": {
-      "reactions": "2026-12-27T23:37:42.178Z"
+      "reactions": "2026-12-30T17:03:44.272Z"
     },
     "metricSources": {
       "reactions": "browser-verified"
-    }
+    },
+    "verificationTimePrecision": "collection-window"
   },
   {
     "id": "linkedin:7514033090072133632",
@@ -340,10 +341,10 @@
     "saves": 5,
     "shares": 0,
     "source": "browser-verified",
-    "updatedAt": "2026-12-27T23:37:42.178Z",
+    "updatedAt": "2026-12-30T17:03:44.272Z",
     "viewsVerifiedAt": "2026-10-09T03:31:08.013Z",
     "metricVerifiedAt": {
-      "views": "2026-12-27T23:37:42.178Z",
+      "views": "2026-12-30T17:03:44.272Z",
       "likes": "2026-10-09T03:31:08.013Z",
       "comments": "2026-10-09T03:31:08.013Z",
       "saves": "2026-10-09T03:31:08.013Z",
@@ -358,7 +359,7 @@
       "engagements": "browser-verified",
       "shares": "browser-verified"
     },
-    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
     "verificationTimePrecision": "collection-window",
     "viewsPrecision": "exact-visible"
   },
@@ -463,10 +464,10 @@
     "saves": 1,
     "shares": 0,
     "source": "browser-verified",
-    "updatedAt": "2026-12-27T23:37:42.178Z",
+    "updatedAt": "2026-12-30T17:03:44.272Z",
     "viewsVerifiedAt": "2026-10-09T03:31:08.013Z",
     "metricVerifiedAt": {
-      "views": "2026-12-27T23:37:42.178Z",
+      "views": "2026-12-30T17:03:44.272Z",
       "likes": "2026-10-09T03:31:08.013Z",
       "comments": "2026-10-09T03:31:08.013Z",
       "saves": "2026-10-09T03:31:08.013Z",
@@ -481,7 +482,7 @@
       "engagements": "browser-verified",
       "shares": "browser-verified"
     },
-    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
     "verificationTimePrecision": "collection-window",
     "viewsPrecision": "exact-visible"
   },
@@ -559,10 +560,10 @@
     "saves": 1,
     "shares": 0,
     "source": "browser-verified",
-    "updatedAt": "2026-12-27T23:37:42.178Z",
+    "updatedAt": "2026-12-30T17:03:44.272Z",
     "viewsVerifiedAt": "2026-10-09T03:31:08.013Z",
     "metricVerifiedAt": {
-      "views": "2026-12-27T23:37:42.178Z",
+      "views": "2026-12-30T17:03:44.272Z",
       "likes": "2026-10-09T03:31:08.013Z",
       "comments": "2026-10-09T03:31:08.013Z",
       "saves": "2026-10-09T03:31:08.013Z",
@@ -577,7 +578,7 @@
       "engagements": "browser-verified",
       "shares": "browser-verified"
     },
-    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
     "verificationTimePrecision": "collection-window",
     "viewsPrecision": "exact-visible"
   },
@@ -657,10 +658,10 @@
     "saves": 2,
     "shares": 0,
     "source": "browser-verified",
-    "updatedAt": "2026-12-27T23:37:42.178Z",
+    "updatedAt": "2026-12-30T17:03:44.272Z",
     "viewsVerifiedAt": "2026-10-09T03:31:08.013Z",
     "metricVerifiedAt": {
-      "views": "2026-12-27T23:37:42.178Z",
+      "views": "2026-12-30T17:03:44.272Z",
       "likes": "2026-10-09T03:31:08.013Z",
       "comments": "2026-10-09T03:31:08.013Z",
       "saves": "2026-10-09T03:31:08.013Z",
@@ -675,7 +676,7 @@
       "engagements": "browser-verified",
       "shares": "browser-verified"
     },
-    "lastAttemptAt": "2026-12-27T23:37:42.178Z",
+    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
     "verificationTimePrecision": "collection-window",
     "viewsPrecision": "exact-visible"
   },
