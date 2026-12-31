@@ -640,16 +640,16 @@
       "YouTube",
       "Spotify"
     ],
-    "views": 200893,
+    "views": 201033,
     "viewsPrecision": "exact-visible",
-    "viewsVerifiedAt": "2026-12-30T17:03:44.272Z",
+    "viewsVerifiedAt": "2026-12-31T14:06:06.063Z",
     "engagements": null,
     "reachStatus": "visible",
     "source": "web-verified",
     "discoveredAt": "2026-07-25T23:50:53.000Z",
-    "verifiedAt": "2026-12-30T17:03:44.272Z",
+    "verifiedAt": "2026-12-31T14:06:06.063Z",
     "notes": "Guest appearance verified on the video page and expanded description. Publication date is day precision; time is a placeholder. Views are video plays, not unique reach. Publisher subscribers are not included in Geoff’s owned audience. Spotify and YouTube are the same July 15 interview; counted once.",
-    "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+    "lastAttemptAt": "2026-12-31T14:06:06.063Z",
     "distributionUrls": [
       "https://open.spotify.com/episode/5bqeSQvESaeaNoT32BPFod"
     ],
@@ -657,7 +657,7 @@
       "podcast:bigdeal:2026-07-15"
     ],
     "metricVerifiedAt": {
-      "views": "2026-12-30T17:03:44.272Z"
+      "views": "2026-12-31T14:06:06.063Z"
     },
     "metricSources": {
       "views": "web-verified"
@@ -711,5 +711,31 @@
     "reachStatus": "visible",
     "discoveredAt": "2026-12-30T17:03:44.272Z",
     "notes": "Guest, publisher, publication day and exact views confirmed on original video page. Publication time is a placeholder. Video views are not unique reach; publisher subscribers excluded from owned audience."
+  },
+  {
+    "id": "youtube:oDcqsto-Mpc",
+    "title": "This Prompt Framework Puts You in the Top 1% of AI Users - Geoff Woods",
+    "publisher": "Marketing Minds with Aleric Heck",
+    "type": "podcast-guest",
+    "platform": "YouTube",
+    "platforms": [
+      "YouTube"
+    ],
+    "url": "https://www.youtube.com/watch?v=oDcqsto-Mpc",
+    "publishedAt": "2026-12-21T12:00:00Z",
+    "datePrecision": "day",
+    "views": 38433,
+    "viewsPrecision": "exact-visible",
+    "viewsVerifiedAt": "2026-12-31T14:06:06.063Z",
+    "verifiedAt": "2026-12-31T14:06:06.063Z",
+    "lastAttemptAt": "2026-12-31T14:06:06.063Z",
+    "source": "web-verified",
+    "engagements": null,
+    "reachStatus": "visible",
+    "discoveredAt": "2026-12-31T14:06:06.063Z",
+    "distributionUrls": [
+      "https://adoutreach.beehiiv.com/p/the-4-letter-ai-framework-that-puts-you-in-the-top-1"
+    ],
+    "notes": "Guest, publisher, publication day and exact views confirmed on original YouTube page. Newsletter published December 26 separately from the video. Publication time is a placeholder. Video views are not unique reach; publisher subscribers excluded from owned audience."
   }
 ]

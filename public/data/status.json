@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:52:54.222Z",
-  "timezone": "America/Vancouver",
+  "generatedAt": "2026-12-31T14:06:06.063Z",
+  "timezone": "America/Los_Angeles",
   "providers": [
     {
       "id": "youtube",
@@ -50,9 +50,9 @@
       "label": "Earned media search",
       "mode": "search",
       "status": "ready",
-      "detail": "December 30 public web and YouTube search; Codie video reverified at 200893 views. Newly archived older Unlocking Moves episode 66, April 16, confirmed on original YouTube page at 92 views. Search not exhaustive.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
-      "lastSuccessAt": "2026-12-30T17:03:44.272Z"
+      "detail": "December 31 public web and YouTube search; Codie video reverified at 201033 views. Newly archived Marketing Minds interview published December 21, confirmed on original YouTube page at 38433 views. Search not exhaustive.",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
+      "lastSuccessAt": "2026-12-31T14:06:06.063Z"
     },
     {
       "id": "loops",
@@ -60,7 +60,7 @@
       "mode": "browser",
       "status": "unavailable",
       "detail": "Built-in browser reached the Loops sign-in page. Previous September 27 subscriber observation retained as stale.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
       "lastAttemptStatus": "login-required"
     },
     {
@@ -68,40 +68,40 @@
       "label": "LinkedIn browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified December 30. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+      "detail": "Signed-in access and audience verified December 31. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-12-30T17:03:44.272Z"
+      "lastSuccessAt": "2026-12-31T14:06:06.063Z"
     },
     {
       "id": "instagram-browser",
       "label": "Instagram browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified December 30. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+      "detail": "Signed-in access and audience verified December 31. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-12-30T17:03:44.272Z"
+      "lastSuccessAt": "2026-12-31T14:06:06.063Z"
     },
     {
       "id": "x-browser",
       "label": "X browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified December 30. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+      "detail": "Signed-in access and audience verified December 31. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-12-30T17:03:44.272Z"
+      "lastSuccessAt": "2026-12-31T14:06:06.063Z"
     },
     {
       "id": "tiktok-browser",
       "label": "TikTok browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified December 30. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2026-12-30T17:03:44.272Z",
+      "detail": "Signed-in access and audience verified December 31. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2026-12-31T14:06:06.063Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2026-12-30T17:03:44.272Z"
+      "lastSuccessAt": "2026-12-31T14:06:06.063Z"
     }
   ]
 }
