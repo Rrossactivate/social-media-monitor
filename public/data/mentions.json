@@ -640,16 +640,16 @@
       "YouTube",
       "Spotify"
     ],
-    "views": 201033,
+    "views": 201166,
     "viewsPrecision": "exact-visible",
-    "viewsVerifiedAt": "2026-12-31T14:06:06.063Z",
+    "viewsVerifiedAt": "2027-01-01T14:04:25.091Z",
     "engagements": null,
     "reachStatus": "visible",
     "source": "web-verified",
     "discoveredAt": "2026-07-25T23:50:53.000Z",
-    "verifiedAt": "2026-12-31T14:06:06.063Z",
+    "verifiedAt": "2027-01-01T14:04:25.091Z",
     "notes": "Guest appearance verified on the video page and expanded description. Publication date is day precision; time is a placeholder. Views are video plays, not unique reach. Publisher subscribers are not included in Geoff’s owned audience. Spotify and YouTube are the same July 15 interview; counted once.",
-    "lastAttemptAt": "2026-12-31T14:06:06.063Z",
+    "lastAttemptAt": "2027-01-01T14:04:25.091Z",
     "distributionUrls": [
       "https://open.spotify.com/episode/5bqeSQvESaeaNoT32BPFod"
     ],
@@ -657,7 +657,7 @@
       "podcast:bigdeal:2026-07-15"
     ],
     "metricVerifiedAt": {
-      "views": "2026-12-31T14:06:06.063Z"
+      "views": "2027-01-01T14:04:25.091Z"
     },
     "metricSources": {
       "views": "web-verified"
@@ -737,5 +737,32 @@
       "https://adoutreach.beehiiv.com/p/the-4-letter-ai-framework-that-puts-you-in-the-top-1"
     ],
     "notes": "Guest, publisher, publication day and exact views confirmed on original YouTube page. Newsletter published December 26 separately from the video. Publication time is a placeholder. Video views are not unique reach; publisher subscribers excluded from owned audience."
+  },
+  {
+    "id": "youtube:tH4Iydjio9I",
+    "title": "How To Use AI To Think Through Hard Problems | Bestselling Author Geoff Woods",
+    "publisher": "The Learning Leader Show with Ryan Hawk",
+    "type": "podcast-guest",
+    "platform": "YouTube",
+    "platforms": [
+      "YouTube",
+      "Podcast"
+    ],
+    "url": "https://www.youtube.com/watch?v=tH4Iydjio9I",
+    "publishedAt": "2026-11-29T12:00:00Z",
+    "datePrecision": "day",
+    "views": 1148,
+    "viewsPrecision": "exact-visible",
+    "viewsVerifiedAt": "2027-01-01T14:04:25.091Z",
+    "verifiedAt": "2027-01-01T14:04:25.091Z",
+    "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+    "source": "web-verified",
+    "engagements": null,
+    "reachStatus": "visible",
+    "discoveredAt": "2027-01-01T14:04:25.091Z",
+    "distributionUrls": [
+      "https://learningleader.com/geoffwoods/"
+    ],
+    "notes": "Original episode 717 page links this video. YouTube publication day November 29; publisher article dated November 28. Time is a placeholder. Exact video views confirmed on original YouTube page; views are not unique reach. Publisher subscribers excluded from owned audience."
   }
 ]
