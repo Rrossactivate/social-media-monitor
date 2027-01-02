@@ -640,16 +640,16 @@
       "YouTube",
       "Spotify"
     ],
-    "views": 201166,
+    "views": 201312,
     "viewsPrecision": "exact-visible",
-    "viewsVerifiedAt": "2027-01-01T14:04:25.091Z",
+    "viewsVerifiedAt": "2027-01-02T14:07:05.221Z",
     "engagements": null,
     "reachStatus": "visible",
     "source": "web-verified",
     "discoveredAt": "2026-07-25T23:50:53.000Z",
-    "verifiedAt": "2027-01-01T14:04:25.091Z",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
     "notes": "Guest appearance verified on the video page and expanded description. Publication date is day precision; time is a placeholder. Views are video plays, not unique reach. Publisher subscribers are not included in Geoff’s owned audience. Spotify and YouTube are the same July 15 interview; counted once.",
-    "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
     "distributionUrls": [
       "https://open.spotify.com/episode/5bqeSQvESaeaNoT32BPFod"
     ],
@@ -657,7 +657,7 @@
       "podcast:bigdeal:2026-07-15"
     ],
     "metricVerifiedAt": {
-      "views": "2027-01-01T14:04:25.091Z"
+      "views": "2027-01-02T14:07:05.221Z"
     },
     "metricSources": {
       "views": "web-verified"
@@ -764,5 +764,32 @@
       "https://learningleader.com/geoffwoods/"
     ],
     "notes": "Original episode 717 page links this video. YouTube publication day November 29; publisher article dated November 28. Time is a placeholder. Exact video views confirmed on original YouTube page; views are not unique reach. Publisher subscribers excluded from owned audience."
+  },
+  {
+    "id": "youtube:1dR62rZpqcQ",
+    "title": "The AI-Driven Leader: Geoff Woods on Human Skills, Strategy, and the Next Era of Leadership (Ep 347)",
+    "publisher": "Why Not Now? with Amy Jo Martin",
+    "type": "podcast-guest",
+    "platform": "YouTube",
+    "platforms": [
+      "YouTube",
+      "Podcast"
+    ],
+    "url": "https://www.youtube.com/watch?v=1dR62rZpqcQ",
+    "publishedAt": "2026-03-12T12:00:00Z",
+    "datePrecision": "day",
+    "views": 1153,
+    "viewsPrecision": "exact-visible",
+    "viewsVerifiedAt": "2027-01-02T14:07:05.221Z",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "source": "web-verified",
+    "engagements": null,
+    "reachStatus": "visible",
+    "discoveredAt": "2027-01-02T14:07:05.221Z",
+    "distributionUrls": [
+      "https://amyjomartin.com/whynotnow347/"
+    ],
+    "notes": "Original episode 347 page links this video. YouTube publication day March 12; publisher article dated March 13. Time is a placeholder. Exact video views confirmed on original YouTube page; views are not unique reach. Publisher subscribers excluded from owned audience."
   }
 ]

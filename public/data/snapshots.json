@@ -12846,5 +12846,121 @@
     "observedOn": "2026-09-12",
     "lastAttemptAt": "2027-01-01T14:04:25.091Z",
     "lastAttemptStatus": "unavailable"
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "instagram-geoff",
+    "audience": 6246,
+    "source": "browser-verified",
+    "precision": "exact",
+    "observedOn": "2027-01-02",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "verificationTimePrecision": "collection-window",
+    "sourceUrl": "https://www.instagram.com/geoffwoods/",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "verified",
+    "metricVerifiedAt": {
+      "audience": "2027-01-02T14:07:05.221Z"
+    },
+    "metricSources": {
+      "audience": "browser-verified"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "linkedin-ai-leadership",
+    "audience": 1400,
+    "source": "browser-verified",
+    "precision": "rounded",
+    "observedOn": "2027-01-02",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "verificationTimePrecision": "collection-window",
+    "sourceUrl": "https://www.linkedin.com/company/ai-thought-leadership/",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "verified",
+    "metricVerifiedAt": {
+      "audience": "2027-01-02T14:07:05.221Z"
+    },
+    "metricSources": {
+      "audience": "browser-verified"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "linkedin-geoff",
+    "audience": 21228,
+    "source": "browser-verified",
+    "precision": "exact",
+    "observedOn": "2027-01-02",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "verificationTimePrecision": "collection-window",
+    "sourceUrl": "https://www.linkedin.com/in/geoff-woods-8534774/",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "verified",
+    "metricVerifiedAt": {
+      "audience": "2027-01-02T14:07:05.221Z"
+    },
+    "metricSources": {
+      "audience": "browser-verified"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "loops-ail-newsletter",
+    "audience": 10980,
+    "source": "carry-forward",
+    "precision": "stale",
+    "verifiedAt": "2026-09-27T13:17:01.428Z",
+    "observedOn": "2026-09-27",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "unavailable"
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "tiktok-geoff",
+    "audience": 69,
+    "source": "browser-verified",
+    "precision": "exact",
+    "observedOn": "2027-01-02",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "verificationTimePrecision": "collection-window",
+    "sourceUrl": "https://www.tiktok.com/@realgeoffwoods",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "verified",
+    "metricVerifiedAt": {
+      "audience": "2027-01-02T14:07:05.221Z"
+    },
+    "metricSources": {
+      "audience": "browser-verified"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "x-geoff",
+    "audience": 4141,
+    "source": "browser-verified",
+    "precision": "exact",
+    "observedOn": "2027-01-02",
+    "verifiedAt": "2027-01-02T14:07:05.221Z",
+    "verificationTimePrecision": "collection-window",
+    "sourceUrl": "https://x.com/geoffwoods",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "verified",
+    "metricVerifiedAt": {
+      "audience": "2027-01-02T14:07:05.221Z"
+    },
+    "metricSources": {
+      "audience": "browser-verified"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "channelId": "youtube-ai-driven-leader",
+    "audience": 2140,
+    "source": "carry-forward",
+    "precision": "stale",
+    "observedOn": "2026-09-12",
+    "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+    "lastAttemptStatus": "unavailable"
   }
 ]

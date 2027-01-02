@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T18:58:29.519Z",
-  "timezone": "America/Vancouver",
+  "generatedAt": "2027-01-02T14:07:05.221Z",
+  "timezone": "America/Los_Angeles",
   "providers": [
     {
       "id": "youtube",
@@ -50,9 +50,9 @@
       "label": "Earned media search",
       "mode": "search",
       "status": "ready",
-      "detail": "January 1 public web and YouTube search; Codie video reverified at 201166 views. Newly archived Learning Leader episode 717 video published November 29, confirmed on original YouTube page at 1148 views. Direct Selling News page inaccessible; no observation saved for that source. Search not exhaustive.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
-      "lastSuccessAt": "2027-01-01T14:04:25.091Z"
+      "detail": "January 2 public web and YouTube search; Codie video reverified at 201312 views. Newly archived older Why Not Now episode 347 video published March 12, confirmed on original YouTube page at 1153 views. Search not exhaustive.",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
+      "lastSuccessAt": "2027-01-02T14:07:05.221Z"
     },
     {
       "id": "loops",
@@ -60,7 +60,7 @@
       "mode": "browser",
       "status": "unavailable",
       "detail": "Built-in browser reached the Loops sign-in page. Previous September 27 subscriber observation retained as stale.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
       "lastAttemptStatus": "login-required"
     },
     {
@@ -68,40 +68,40 @@
       "label": "LinkedIn browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified January 1. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+      "detail": "Signed-in access and audience verified January 2. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2027-01-01T14:04:25.091Z"
+      "lastSuccessAt": "2027-01-02T14:07:05.221Z"
     },
     {
       "id": "instagram-browser",
       "label": "Instagram browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified January 1. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+      "detail": "Signed-in access and audience verified January 2. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2027-01-01T14:04:25.091Z"
+      "lastSuccessAt": "2027-01-02T14:07:05.221Z"
     },
     {
       "id": "x-browser",
       "label": "X browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified January 1. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+      "detail": "Signed-in access and audience verified January 2. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2027-01-01T14:04:25.091Z"
+      "lastSuccessAt": "2027-01-02T14:07:05.221Z"
     },
     {
       "id": "tiktok-browser",
       "label": "TikTok browser",
       "mode": "browser",
       "status": "ready",
-      "detail": "Signed-in access and audience verified January 1. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
-      "lastAttemptAt": "2027-01-01T14:04:25.091Z",
+      "detail": "Signed-in access and audience verified January 2. Visible activity inspected with limited coverage; company audience rounded to 1.4K. Unobserved metrics retain prior times.",
+      "lastAttemptAt": "2027-01-02T14:07:05.221Z",
       "lastAttemptStatus": "ready",
-      "lastSuccessAt": "2027-01-01T14:04:25.091Z"
+      "lastSuccessAt": "2027-01-02T14:07:05.221Z"
     }
   ]
 }
